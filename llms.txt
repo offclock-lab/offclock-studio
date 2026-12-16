@@ -44,7 +44,7 @@
 - [홈](https://offclock-lab.github.io/offclock-studio/): 서비스 소개, 패키지, 견적 계산기, 샘플, 진행 과정, FAQ
 - [패키지와 가격](https://offclock-lab.github.io/offclock-studio/#packages): 4개 패키지 가격과 옵션 단가
 - [견적 계산기](https://offclock-lab.github.io/offclock-studio/#quote): 패키지·옵션 선택 시 예상 금액 계산
-- [샘플](https://offclock-lab.github.io/offclock-studio/#samples): 가상 가게 "화덕포차 불금"으로 만든 카드뉴스 5장 예시
+- [샘플](https://offclock-lab.github.io/offclock-studio/samples/restaurant-sample/): 가상 가게 "화덕포차 불금"으로 만든 한 달 운영 샘플 — 카드뉴스 5장, 플레이스 소식 4건, 리뷰 답글 5개, 월간 콘텐츠 캘린더 10건
 - [진행 과정](https://offclock-lab.github.io/offclock-studio/#process): 요청서부터 납품까지 5단계
 - [FAQ](https://offclock-lab.github.io/offclock-studio/#faq): 사진·계정 권한·수정·결제·성과·환불
 
